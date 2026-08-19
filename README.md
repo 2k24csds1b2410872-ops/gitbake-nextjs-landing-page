@@ -1,101 +1,151 @@
-# GitBake
+# 🍪 GitBake — GitHub Reimagined as a Bakery
 
-**Commit to something delicious.**
+> **Commit to something delicious.**
 
-A premium developer-themed bakery landing page — a fictional creative reimagining of GitHub as a bakery brand for developers. Built as a frontend development internship assignment.
+GitBake is a creative single-page landing website that reimagines **GitHub as a premium bakery brand built especially for developers**.
 
-![GitBake](https://images.unsplash.com/photo-1558961363-fa8fdf8db845?w=1200&q=80)
+The project was created as a Front-End Development Internship assignment, focusing on creativity, responsive design, visual presentation, and modern Next.js development.
 
-## Features
+---
 
-- Single-page premium landing experience
-- Developer ↔ bakery terminology woven throughout
-- Fully responsive (mobile, tablet, desktop)
-- Reusable React components with TypeScript
-- Tailwind CSS with custom design tokens
-- Subtle scroll reveal and entrance animations
-- Terminal-inspired UI elements
-- SEO metadata and semantic HTML
-- Ready for Vercel deployment
+## 🌐 Live Demo
 
-## Tech Stack
+**Live Website:**  
+_Add your Vercel deployment URL here_
 
-- [Next.js 15](https://nextjs.org/) (App Router)
-- [React 19](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Tailwind CSS 3](https://tailwindcss.com/)
+**GitHub Repository:**  
+_Add your GitHub repository URL here_
 
-## Getting Started
+---
 
-### Prerequisites
+## 💡 Concept
 
-- Node.js 18.17 or later
-- npm
+What if GitHub wasn't a platform for repositories and code...
 
-### Install & Run
+What if it was a bakery?
 
-```bash
-npm install
-npm run dev
-```
+GitBake transforms familiar developer terminology into a bakery experience:
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+| Developer World | GitBake |
+|---|---|
+| Commit | Commit Cookies |
+| Merge | Merge Croissants |
+| Bug Fix | Bug-Fix Brownies |
+| Deploy | Deploy Cupcakes |
+| Pull Request | Pull Request Coffee |
 
-### Production Build
+The goal was to create a fun but professional brand experience that immediately connects with developers while still feeling like a real premium bakery.
 
-```bash
-npm run build
-npm start
-```
+---
 
-### Lint
+## ✨ Features
 
-```bash
-npm run lint
-```
+### 🧭 Responsive Navigation
+- Sticky navigation bar
+- Smooth section navigation
+- Mobile-friendly hamburger menu
+- Clear call-to-action buttons
 
-## Deploy to Vercel
+### 🍪 Hero Section
+- Bold developer-inspired headline
+- Premium bakery imagery
+- Animated terminal interface
+- Developer-themed messaging
+- Primary and secondary CTAs
 
-1. Push this repository to GitHub
-2. Import the project at [vercel.com/new](https://vercel.com/new)
-3. Vercel auto-detects Next.js — click **Deploy**
+### ⭐ Featured Product
+- Developer Starter Pack
+- Best Seller badge
+- Product highlights
+- Developer-inspired product collection
+- Pricing and CTA
 
-Or use the Vercel CLI:
+### 🧁 Product Menu
+Includes:
 
-```bash
-npx vercel
-```
+- Commit Cookies
+- Merge Croissants
+- Bug-Fix Brownies
+- Deploy Cupcakes
+- Pull Request Coffee
 
-## Project Structure
+Each product includes:
+- Product image
+- Description
+- Price
+- Add to Cart CTA
 
-```
-app/
-  layout.tsx       # Root layout, fonts, metadata
-  page.tsx         # Landing page composition
-  globals.css      # Global styles & Tailwind
+### 💻 Built for Developers
+Highlights the brand's developer-focused features using concepts such as:
+- Fresh Commits
+- Zero Merge Conflicts
+- Open Source Ingredients
+- Continuous Delivery
 
-components/
-  Navbar.tsx       # Sticky navigation
-  Hero.tsx         # Hero section
-  FeaturedProduct.tsx
-  ProductMenu.tsx
-  ProductCard.tsx
-  WhyGitBake.tsx
-  HowItWorks.tsx
-  Testimonials.tsx
-  FinalCTA.tsx
-  Footer.tsx
-  Button.tsx       # Reusable CTA button
-  Logo.tsx         # GitBake brand mark
-  Terminal.tsx     # Terminal UI component
-  ScrollReveal.tsx # Scroll animation wrapper
+### 🔄 How It Works
+A simple three-step flow:
 
-lib/
-  constants.ts     # Products, testimonials, shared data
-```
+1. Choose Your Commit
+2. Push Your Order
+3. Ship Happiness
 
-## Disclaimer
+### 💬 Testimonials
+Developer-themed customer reviews designed to make the landing page feel like a real product brand.
 
-GitBake is a **fictional creative concept** for an internship assignment. It is not affiliated with, endorsed by, or connected to GitHub, Inc.
+### 📱 Fully Responsive
+The website is optimized for:
 
-© 2026 GitBake. A fictional creative concept.
+- Mobile
+- Tablet
+- Desktop
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js 15**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Next.js Image Optimization**
+- **Google Fonts**
+- **Unsplash Images**
+
+---
+
+## 📁 Project Structure
+
+```text
+gitbake-nextjs-landing-page/
+│
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   ├── Button.tsx
+│   ├── FeaturedProduct.tsx
+│   ├── Footer.tsx
+│   ├── Hero.tsx
+│   ├── HowItWorks.tsx
+│   ├── Menu.tsx
+│   ├── ProductCard.tsx
+│   ├── ScrollReveal.tsx
+│   ├── Terminal.tsx
+│   └── ...
+│
+├── lib/
+│   └── constants.ts
+│
+├── public/
+│   └── ...
+│
+├── .gitignore
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── tailwind.config.ts
+├── tsconfig.json
+└── README.md
