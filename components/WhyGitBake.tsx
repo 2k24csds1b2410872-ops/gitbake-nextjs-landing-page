@@ -58,7 +58,7 @@ export default function WhyGitBake() {
         <ScrollReveal>
           <div className="mb-12 text-center md:mb-16">
             <span className="font-mono text-xs tracking-widest text-bakery uppercase">
-              // Why choose us
+              {/* // Why choose us */}
             </span>
             <h2
               id="why-heading"
@@ -81,7 +81,7 @@ export default function WhyGitBake() {
                   {feature.description}
                 </p>
                 <div className="mt-4 font-mono text-[10px] text-cream-dim opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                  // status: operational
+                  {/* // status: operational */}
                 </div>
               </article>
             </ScrollReveal>

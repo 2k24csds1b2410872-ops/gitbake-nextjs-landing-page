@@ -33,7 +33,7 @@ export default function Testimonials() {
         <ScrollReveal>
           <div className="mb-12 text-center md:mb-16">
             <span className="font-mono text-xs tracking-widest text-bakery uppercase">
-              // Testimonials
+              {/* // Testimonials */}
             </span>
             <h2
               id="reviews-heading"

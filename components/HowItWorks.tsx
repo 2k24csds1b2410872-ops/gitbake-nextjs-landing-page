@@ -12,13 +12,13 @@ export default function HowItWorks() {
         <ScrollReveal>
           <div className="mb-12 text-center md:mb-16">
             <span className="font-mono text-xs tracking-widest text-bakery uppercase">
-              // Workflow
+              {/* // Workflow */}
             </span>
             <h2
               id="how-heading"
               className="mt-3 font-display text-4xl font-bold tracking-tight text-cream md:text-5xl"
             >
-              HOW IT WORKS
+              {/* HOW IT WORKS */}
             </h2>
           </div>
         </ScrollReveal>

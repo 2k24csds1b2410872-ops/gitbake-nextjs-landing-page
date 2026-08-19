@@ -20,7 +20,7 @@ export default function FinalCTA() {
       <div className="relative mx-auto max-w-4xl px-5 text-center md:px-8">
         <ScrollReveal>
           <span className="font-mono text-xs tracking-widest text-bakery uppercase">
-            // One last commit
+            {/* // One last commit */}
           </span>
 
           <h2

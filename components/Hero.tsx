@@ -24,7 +24,7 @@ export default function Hero() {
             className="mb-4 animate-fade-up font-mono text-xs tracking-widest text-bakery uppercase opacity-0 md:text-sm"
             style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}
           >
-            // The bakery built for developers
+            {/* // The bakery built for developers */}
           </p>
 
           <h1

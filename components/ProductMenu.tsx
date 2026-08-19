@@ -13,7 +13,7 @@ export default function ProductMenu() {
         <ScrollReveal>
           <div className="mb-12 text-center md:mb-16">
             <span className="font-mono text-xs tracking-widest text-bakery uppercase">
-              // Browse our commits
+              {/* // Browse our commits */}
             </span>
             <h2
               id="menu-heading"
